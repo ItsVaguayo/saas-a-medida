@@ -1,16 +1,16 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:2563eb,55:7c3aed,100:d97757&text=saas-a-medida&fontColor=ffffff&fontSize=66&fontAlignY=36&desc=Plugin%20de%20Claude%20Code%20para%20hacer%20software%20a%20medida&descAlignY=57&descSize=19&animation=fadeIn" alt="saas-a-medida, plugin de Claude Code para hacer software a medida" width="100%">
+<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:38bdf8,50:2563eb,100:1e3a8a&text=saas-a-medida&fontColor=ffffff&fontSize=66&fontAlignY=36&desc=Plugin%20de%20Claude%20Code%20para%20hacer%20software%20a%20medida&descAlignY=57&descSize=19&animation=fadeIn" alt="saas-a-medida, plugin de Claude Code para hacer software a medida" width="100%">
 
-<a href="#así-se-trabaja"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=26&duration=2600&pause=1100&color=7C3AED&center=true&vCenter=true&width=760&height=48&lines=Del+cuestionario+del+cliente+a+producci%C3%B3n;Un+alcance+en+PDF+que+el+cliente+entiende;Un+PR+por+m%C3%B3dulo%2C+revisado+antes+de+entrar;72+piezas+de+interfaz+listas+para+copiar;T%C3%BA+decides.+Claude+prepara+y+pregunta" alt="Del cuestionario del cliente a producción"></a>
+<a href="#así-se-trabaja"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=26&duration=2600&pause=1100&color=2563EB&center=true&vCenter=true&width=760&height=48&lines=Del+cuestionario+del+cliente+a+producci%C3%B3n;Un+alcance+en+PDF+que+el+cliente+entiende;Un+PR+por+m%C3%B3dulo%2C+revisado+antes+de+entrar;72+piezas+de+interfaz+listas+para+copiar;T%C3%BA+decides.+Claude+prepara+y+pregunta" alt="Del cuestionario del cliente a producción"></a>
 
 <br>
 
 [![Versión](https://img.shields.io/badge/versión-1.3.0-2563eb?style=for-the-badge)](.claude-plugin/plugin.json)
 [![Claude Code](https://img.shields.io/badge/Claude_Code-plugin-d97757?style=for-the-badge&logo=claude&logoColor=white)](https://docs.claude.com/en/docs/claude-code)
-[![Licencia](https://img.shields.io/badge/licencia-CC_BY--NC_4.0-7c3aed?style=for-the-badge&logo=creativecommons&logoColor=white)](LICENSE)
+[![Licencia](https://img.shields.io/badge/licencia-CC_BY--NC_4.0-1e40af?style=for-the-badge&logo=creativecommons&logoColor=white)](LICENSE)
 [![Estrellas](https://img.shields.io/github/stars/ItsVaguayo/saas-a-medida?style=for-the-badge&logo=github&color=0b1220)](https://github.com/ItsVaguayo/saas-a-medida/stargazers)
-[![Último cambio](https://img.shields.io/github/last-commit/ItsVaguayo/saas-a-medida?style=for-the-badge&label=último%20cambio&color=059669)](https://github.com/ItsVaguayo/saas-a-medida/commits/main)
+[![Último cambio](https://img.shields.io/github/last-commit/ItsVaguayo/saas-a-medida?style=for-the-badge&label=último%20cambio&color=0ea5e9)](https://github.com/ItsVaguayo/saas-a-medida/commits/main)
 
 **[Instalación](#-instalación)** &nbsp;·&nbsp; **[Así se trabaja](#-así-se-trabaja)** &nbsp;·&nbsp; **[Las fases](#-las-fases)** &nbsp;·&nbsp; **[El cliente](#-lo-que-recibe-el-cliente)** &nbsp;·&nbsp; **[El kit](#-el-kit-de-interfaz)** &nbsp;·&nbsp; **[En equipo](#-en-equipo)**
 
@@ -119,17 +119,17 @@ En un proyecto ya empezado, mira sus ficheros y su historial, te dice en qué fa
 
 | | Fase | Qué sale | Se cierra cuando |
 |:-:|---|---|---|
-| 🔵 **0** | Equipo y proyecto | Ficha, `CLAUDE.md`, `docs/`, CI y ramas protegidas | confirmas equipo y carpetas |
-| 🔵 **1** | Información del cliente | Lo que contó, y sus dudas en un panel | lo que decide el alcance tiene respuesta |
-| 🔵 **2** | Maqueta base | Demo de partida o referencia, stack decidido | confirmas la base |
-| 🟣 **3** | Documento de alcance | PDF para el cliente | lo revisas y lo envías tú |
-| 🟣 **4** | Plan de la plataforma | Pantallas, roles y recorridos | lo apruebas |
-| 🟣 **5** | Mockups y estilo | Dos o tres direcciones, la elegida en variables | eliges una |
-| 🟠 **6** | Plan técnico | Especificación, reparto, ramas, avance por módulo | lo das por bueno |
-| 🟠 **7** | Desarrollo | Un PR por módulo, revisado y con el CI en verde | todo está en `develop` |
-| 🟢 **8** | Demo al cliente | Guion, datos de demo, correcciones | el cliente da su conformidad por escrito |
-| 🟢 **9** | Producción | Despliegue seguro, legal y copias que salen del servidor | se ha probado una restauración |
-| 🟢 **10** | Soporte | Registro de cambios e incidencias | no se cierra |
+| **0** | Equipo y proyecto | Ficha, `CLAUDE.md`, `docs/`, CI y ramas protegidas | confirmas equipo y carpetas |
+| **1** | Información del cliente | Lo que contó, y sus dudas en un panel | lo que decide el alcance tiene respuesta |
+| **2** | Maqueta base | Demo de partida o referencia, stack decidido | confirmas la base |
+| **3** | Documento de alcance | PDF para el cliente | lo revisas y lo envías tú |
+| **4** | Plan de la plataforma | Pantallas, roles y recorridos | lo apruebas |
+| **5** | Mockups y estilo | Dos o tres direcciones, la elegida en variables | eliges una |
+| **6** | Plan técnico | Especificación, reparto, ramas, avance por módulo | lo das por bueno |
+| **7** | Desarrollo | Un PR por módulo, revisado y con el CI en verde | todo está en `develop` |
+| **8** | Demo al cliente | Guion, datos de demo, correcciones | el cliente da su conformidad por escrito |
+| **9** | Producción | Despliegue seguro, legal y copias que salen del servidor | se ha probado una restauración |
+| **10** | Soporte | Registro de cambios e incidencias | no se cierra |
 
 Al cerrar el proyecto se apuntan las lecciones, para que la skill llegue mejor al siguiente.
 
@@ -325,6 +325,6 @@ Las skills de terceros incluidas mantienen su propia licencia: [THIRD_PARTY_NOTI
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:2563eb,55:7c3aed,100:d97757&section=footer" alt="" width="100%">
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:38bdf8,50:2563eb,100:1e3a8a&section=footer" alt="" width="100%">
 
 </div>
