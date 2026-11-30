@@ -46,7 +46,7 @@ En pareja o en grupo, una persona habla con el cliente (campo `contacto_cliente`
 | 3. Documento de alcance | `docs/viabilidad.md` y el PDF de alcance para el cliente | la persona lo revisa y lo envía ella | `references/fase-3-alcance.md` |
 | 4. Plan de la plataforma | `docs/plan-plataforma.md` | la persona lo aprueba | `references/fase-4-plan-plataforma.md` |
 | 5. Mockups y estilo | dos o tres direcciones, estilo fijado en variables | la persona elige una dirección | `references/fase-5-mockups.md` |
-| 6. Plan técnico | `docs/especificacion.md`, `docs/plan-tecnico.md`, `docs/avance/` | la persona lo da por bueno | `references/fase-6-plan-tecnico.md` |
+| 6. Plan técnico | `docs/especificacion.md`, `docs/plan-tecnico.md`, `docs/avance/`, `docs/fases-base.md` | la persona lo da por bueno | `references/fase-6-plan-tecnico.md` |
 | 7. Desarrollo por módulos | un PR por módulo, revisado e integrado | todos los módulos están en `develop` | `references/fase-7-desarrollo.md` |
 | 8. Demo al cliente | guion, datos de demo, ensayo de la migración, correcciones en la especificación | el cliente da su conformidad por escrito | `references/fase-8-demo.md` |
 | 9. Producción | app desplegada con seguridad y legal hechos, datos reales dentro | la app funciona en producción con copias fuera del servidor | `references/fase-9-produccion.md` |
@@ -83,5 +83,6 @@ Si una skill no está instalada, sigue sin ella, dilo y ofrece instalarla con `b
 - `references/desarrollo-backend.md` y `references/desarrollo-frontend.md`: cómo se construye y se comprueba cada módulo.
 - `references/kit-componentes.md`: el kit de 41 módulos de interfaz y cómo se copia uno al proyecto.
 - `references/componentes-complementarios.md`: los otros 31 componentes de `assets/componentes/`, cuándo se usan en vez de los del kit y cómo se copian.
+- `references/fases-os.md`: las fases y el porcentaje que ve el cliente en el OS de Custom Soft Lab, generados desde `docs/avance/` con `scripts/fases.py`.
 - `references/lecciones.md`: qué se apunta al cerrar para mejorar la skill.
 - `references/skills.md` y `references/ahorro-tokens.md`.

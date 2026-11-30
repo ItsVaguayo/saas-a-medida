@@ -26,6 +26,6 @@ El guion y cualquier mensaje para el cliente los revisa la persona antes de usar
 
 ## Se cierra cuando
 
-El cliente da su conformidad por escrito (un correo o un mensaje de la persona que decide, fase 1, pregunta 12), diciendo qué da por bueno y qué correcciones quedan. Una conformidad de palabra en la reunión se confirma después con un mensaje que la persona revisa y envía. Apúntalo en `docs/decisiones.md` con la fecha, quién la dio y dónde está el mensaje, y marca la fase como hecha en `fases` de `.claude/saas-a-medida.json`.
+El cliente da su conformidad por escrito (un correo o un mensaje de la persona que decide, fase 1, pregunta 12), diciendo qué da por bueno y qué correcciones quedan. Una conformidad de palabra en la reunión se confirma después con un mensaje que la persona revisa y envía. Apúntalo en `docs/decisiones.md` con la fecha, quién la dio y dónde está el mensaje, y marca la fase como hecha en `fases` de `.claude/saas-a-medida.json`. En `docs/fases-base.md`, «Demo al cliente y correcciones» a `[x]`, y reimporta las fases en el OS (`fases-os.md`).
 
 Antes de pasar a la fase 9, apunta las lecciones de la demo (`lecciones.md`).

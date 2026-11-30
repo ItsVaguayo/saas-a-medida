@@ -1,6 +1,6 @@
 # Fase 6. Plan técnico
 
-Con el estilo elegido, se escribe lo que hay que construir y cómo se reparte. Son tres documentos: la especificación (qué se construye), el plan técnico (quién, en qué orden y con qué ramas) y el avance (cuánto falta).
+Con el estilo elegido, se escribe lo que hay que construir y cómo se reparte. Son tres documentos: la especificación (qué se construye), el plan técnico (quién, en qué orden y con qué ramas) y el avance (cuánto falta). Del avance sale también el mapa de fases que ve el cliente en el OS de Custom Soft Lab.
 
 ## 1. La especificación: `docs/especificacion.md`
 
@@ -108,6 +108,10 @@ En modo individual también se trabaja con rama y PR: el PR es donde corre el CI
 Un fichero por módulo (`docs/avance/M4-asistencia.md`, plantilla en `assets/docs/avance-modulo.md`), que solo toca quien hace ese módulo; así dos PR nunca chocan por el avance. El total no se guarda en ningún sitio: lo calcula `python3 "${CLAUDE_SKILL_DIR}/scripts/avance.py"` cada vez que alguien pregunta.
 
 Cada módulo tiene un peso fijo según su tamaño (pequeño 1, mediano 2, grande 3) y una lista de puntos sacada de su especificación. Un punto vale 1 si está en código con su test, 0,5 si está a medias y 0 si falta. Lo que depende del cliente cuenta como 0 hasta que responda. El avance global es la suma de peso por avance dividida por la suma de pesos. Sirve para responder «¿cuánto queda?» sin adivinar.
+
+## 4. Las fases del OS: `docs/fases-base.md`
+
+Copia `assets/docs/fases-base.md` a `docs/fases-base.md` (demo, infraestructura y entrega) y pon a cada fichero de `docs/avance/` su línea `Código:`. `scripts/fases.py` junta las dos cosas en el fichero que se importa en la ficha del Trabajo del OS; de ahí sale el porcentaje que ve el cliente, y los commits con `#codigo` aparecen en su módulo. Cómo montarlo, importarlo y vincular el repo: `references/fases-os.md`.
 
 ## Se cierra cuando
 

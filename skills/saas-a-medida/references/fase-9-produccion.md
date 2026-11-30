@@ -80,4 +80,4 @@ Desplegar en el servidor del cliente o en el nuestro, con qué dominio y con qu�
 
 ## Se cierra cuando
 
-La app funciona en producción, las copias se hacen, salen del servidor y se ha probado una restauración. Marca la fase como hecha en `fases` de `.claude/saas-a-medida.json`, apunta las lecciones del proyecto (`lecciones.md`) y pasa a la fase 10.
+La app funciona en producción, las copias se hacen, salen del servidor y se ha probado una restauración. Marca la fase como hecha en `fases` de `.claude/saas-a-medida.json`, marca `[x]` lo hecho de «Integración en infraestructura» y «Pruebas y entrega» en `docs/fases-base.md`, pide la última reimportación de las fases en el OS (`fases-os.md`), apunta las lecciones del proyecto (`lecciones.md`) y pasa a la fase 10.

@@ -63,15 +63,15 @@ Guarda el resultado de cada ronda en `docs/qa/<fecha>-<módulo>.md`, dentro del 
 
 ```bash
 git push -u origin modulo/<nombre>
-gh pr create --base develop --title "M4 · Asistencia a sesiones" --reviewer <usuario-del-compañero>
+gh pr create --base develop --title "M4 · Asistencia a sesiones #asistencia" --reviewer <usuario-del-compañero>
 gh pr checks --watch      # el CI tiene que acabar en verde
 ```
 
-La descripción sigue `.github/pull_request_template.md`: qué hace, cómo probarlo, capturas de las pantallas, qué falta y qué dudas quedan abiertas. Pide la revisión a quien diga el plan técnico. Solo, abre el PR igualmente y revísalo tú con las skills.
+El título lleva el código del módulo (la línea `Código:` de su fichero de `docs/avance/`): con «Squash and merge» el título es el commit que queda en `develop`, y así sale en su módulo en el OS. La descripción sigue `.github/pull_request_template.md`: qué hace, cómo probarlo, capturas de las pantallas, qué falta y qué dudas quedan abiertas. Pide la revisión a quien diga el plan técnico. Solo, abre el PR igualmente y revísalo tú con las skills.
 
 ### 6. Integrar
 
-El PR ya lleva al día el fichero del módulo en `docs/avance/`. Cuando está aprobado y con el CI en verde: «Squash and merge» a `develop` y borra la rama. Si el PR ha recibido commits después de la aprobación, quien lo revisó vuelve a mirarlo (el aviso de PR se lo recuerda).
+El PR ya lleva al día el fichero del módulo en `docs/avance/`. Cuando está aprobado y con el CI en verde: «Squash and merge» a `develop` y borra la rama. Después, genera las fases desde `develop` con `scripts/fases.py` y pide a la persona que las reimporte en el OS (`references/fases-os.md`). Si el PR ha recibido commits después de la aprobación, quien lo revisó vuelve a mirarlo (el aviso de PR se lo recuerda).
 
 ## Revisar el PR de un compañero
 

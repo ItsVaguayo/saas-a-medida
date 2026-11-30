@@ -1,6 +1,6 @@
 # Avisos de terceros
 
-Este plugin incluye, sin cambios, skills de otros autores para que se instalen con él. Cada carpeta conserva su licencia (`LICENSE`) y un `ORIGEN.md` con el repositorio y el commit del que se copió. Todo lo demás del plugin es MIT (`LICENSE` en la raíz).
+Este plugin incluye, sin cambios, skills de otros autores para que se instalen con él. Cada carpeta conserva su licencia (`LICENSE`) y un `ORIGEN.md` con el repositorio y el commit del que se copió. Todo lo demás del plugin es de ItsVaguayo con licencia CC BY-NC 4.0 (`LICENSE` en la raíz). La licencia de cada skill de terceros permite incluirla aquí; quien la reutilice por separado sigue sus condiciones, no las de este plugin.
 
 | Skill | Autor | Repositorio | Licencia |
 |---|---|---|---|
