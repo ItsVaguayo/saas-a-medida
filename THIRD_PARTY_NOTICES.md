@@ -10,6 +10,10 @@ Este plugin incluye, sin cambios, skills de otros autores para que se instalen c
 | `emil-design-eng` | Emil Kowalski | https://github.com/emilkowalski/skills | MIT |
 | `mobile-native` | Emil Kowalski | https://github.com/emilkowalski/skills | MIT |
 | `break-ui` | Emil Kowalski | https://github.com/emilkowalski/skills | MIT |
+| `animate` | Emil Kowalski | https://github.com/emilkowalski/skills | MIT |
+| `review-animations` | Emil Kowalski | https://github.com/emilkowalski/skills | MIT |
+| `prototype` | Emil Kowalski | https://github.com/emilkowalski/skills | MIT |
+| `pick-ui-library` | Emil Kowalski | https://github.com/emilkowalski/skills | MIT |
 | `fixing-accessibility` | Julien Thibeaut | https://github.com/ibelick/ui-skills | MIT |
 
 `impeccable` incluye a su vez material derivado de `ehmo/platform-design-skills` (MIT), según su `NOTICE.md`.

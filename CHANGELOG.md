@@ -1,5 +1,16 @@
 # Cambios
 
+## 1.4.0
+
+- Cuatro skills más dentro del plugin, de Emil Kowalski (MIT): `animate`, `review-animations`, `prototype` y `pick-ui-library`. `references/skills.md` dice en qué fase se usa cada una.
+- README: apartado de seguridad con las tres piezas y la lista de la fase 9, y apartado de skills (incluidas, dependencias y recomendadas).
+
+## 1.3.0
+
+- Fases para el OS de Custom Soft Lab: `scripts/fases.py` genera el fichero que se importa a partir de `docs/fases-base.md` y `docs/avance/`. Guía `references/fases-os.md`, plantilla `assets/docs/fases-base.md` y línea `Código:` en `avance-modulo.md`.
+- Licencia: CC BY-NC 4.0 a nombre de ItsVaguayo (antes MIT). Las skills de terceros conservan la suya.
+- README nuevo, con imágenes.
+
 ## 1.2.1
 
 - Otros 31 componentes de React en `assets/componentes/`, que complementan al kit: estructura, cifras y gráficos, formularios y bloques de producto. Mismos tokens (`--tono`, `--acento`, `--tinta`, `--linea`, `--e-N`, `--radio`), prefijo `c-`, catálogo propio (puerto 5191) y 61 pruebas. Guía nueva, `references/componentes-complementarios.md`.

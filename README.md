@@ -6,13 +6,13 @@
 
 <br>
 
-[![Versión](https://img.shields.io/badge/versión-1.3.0-2563eb?style=for-the-badge)](.claude-plugin/plugin.json)
+[![Versión](https://img.shields.io/badge/versión-1.4.0-2563eb?style=for-the-badge)](.claude-plugin/plugin.json)
 [![Claude Code](https://img.shields.io/badge/Claude_Code-plugin-d97757?style=for-the-badge&logo=claude&logoColor=white)](https://docs.claude.com/en/docs/claude-code)
 [![Licencia](https://img.shields.io/badge/licencia-CC_BY--NC_4.0-1e40af?style=for-the-badge&logo=creativecommons&logoColor=white)](LICENSE)
 [![Estrellas](https://img.shields.io/github/stars/ItsVaguayo/saas-a-medida?style=for-the-badge&logo=github&color=0b1220)](https://github.com/ItsVaguayo/saas-a-medida/stargazers)
 [![Último cambio](https://img.shields.io/github/last-commit/ItsVaguayo/saas-a-medida?style=for-the-badge&label=último%20cambio&color=0ea5e9)](https://github.com/ItsVaguayo/saas-a-medida/commits/main)
 
-**[Instalación](#-instalación)** &nbsp;·&nbsp; **[Así se trabaja](#-así-se-trabaja)** &nbsp;·&nbsp; **[Las fases](#-las-fases)** &nbsp;·&nbsp; **[El cliente](#-lo-que-recibe-el-cliente)** &nbsp;·&nbsp; **[El kit](#-el-kit-de-interfaz)** &nbsp;·&nbsp; **[En equipo](#-en-equipo)**
+**[Instalación](#-instalación)** &nbsp;·&nbsp; **[Así se trabaja](#-así-se-trabaja)** &nbsp;·&nbsp; **[Las fases](#-las-fases)** &nbsp;·&nbsp; **[El cliente](#-lo-que-recibe-el-cliente)** &nbsp;·&nbsp; **[El kit](#-el-kit-de-interfaz)** &nbsp;·&nbsp; **[En equipo](#-en-equipo)** &nbsp;·&nbsp; **[Seguridad](#-seguridad)** &nbsp;·&nbsp; **[Skills](#-skills)**
 
 </div>
 
@@ -268,8 +268,52 @@ Sirve igual para una persona sola. Con dos o más, añade esto:
 - [x] **Lista de salida** con seguridad y textos legales para España y la UE.
 - [x] **Despliegue con red:** copia previa, comprobación de salud, vuelta atrás automática y copia nocturna fuera del servidor.
 
+## 🔒 Seguridad
+
+No hay una skill de seguridad copiada dentro del plugin: la seguridad va por tres caminos que se instalan o vienen aparte, más una lista propia.
+
+| | Qué es | Cuándo actúa |
+|---|---|---|
+| **`/security-review`** | Viene con Claude Code | En cada PR que toca algo sensible, y sobre el repo entero antes de producción |
+| **`claude-security`** | Plugin oficial de Anthropic, se instala solo con este | Auditoría a fondo antes de desplegar |
+| **`security-guidance`** | Opcional, grupo «seguridad continua» | Avisa mientras se edita. Gasta tokens en cada turno |
+
+Y antes de cada despliegue, la fase 9 comprueba esto a mano:
+
+- [x] Contraseñas con hash lento (scrypt, bcrypt o argon2)
+- [x] Cookie de sesión `HttpOnly`, `Secure` y `SameSite`, que caduca y se puede cerrar en todos los dispositivos
+- [x] Límite de intentos y bloqueo temporal en el inicio de sesión
+- [x] Ninguna ruta devuelve datos de otro cliente o de otro rol
+- [x] Subidas con el tipo comprobado por contenido y tamaño máximo
+- [x] Cabeceras: `Content-Security-Policy`, `Strict-Transport-Security` y compañía
+- [x] Dependencias sin fallos conocidos y ningún secreto en el historial del repo
+
 > [!WARNING]
 > Claude pregunta antes de construir cualquier cosa que cambie permisos o envíe datos a terceros: familias, clientes finales u otras empresas.
+
+## 🧠 Skills
+
+**Vienen dentro del plugin** (11, copiadas sin cambios de sus autores, cada una con su licencia):
+
+| Skill | Para qué | Autor |
+|---|---|---|
+| `impeccable` | Auditoría y pulido de diseño | Paul Bakaus |
+| `emil-design-eng` | Detalles de pulido de interfaz | Emil Kowalski |
+| `animate` | Crear las animaciones de una pantalla | Emil Kowalski |
+| `review-animations` | Revisar animaciones ya hechas | Emil Kowalski |
+| `prototype` | Varias versiones de una pieza para elegir | Emil Kowalski |
+| `pick-ui-library` | Elegir librería de interfaz con criterio | Emil Kowalski |
+| `mobile-native` | Que la web se sienta nativa en el móvil | Emil Kowalski |
+| `break-ui` | Probar pantallas con datos extremos | Emil Kowalski |
+| `fixing-accessibility` | Etiquetas, teclado, foco y contraste | Julien Thibeaut |
+| `web-design-guidelines` | Revisión contra las pautas de Vercel | Vercel |
+| `vercel-react-best-practices` | Rendimiento de React | Vercel |
+
+**Se instalan solas con él:** `feature-dev` · `frontend-design` · `pr-review-toolkit` · `claude-security`
+
+**Recomendadas, las ofrece en el primer proyecto:** `doc-coauthoring` para redactar con el cliente, `compound-engineering` para el plan técnico, los plugins legales de `claude-para-abogados`, Playwright, Figma y `context7`. Si ya tienes `typography-audit` o `accessible-animation`, también las usa.
+
+Licencias y orígenes en [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
 ## 🧰 Requisitos
 
@@ -301,17 +345,6 @@ skills/saas-a-medida/
   scripts/               PDF, aviso de PR, avance, fases del OS, protección de ramas y comprobaciones
 skills/<otras>/          skills de terceros, cada una con su LICENSE y su ORIGEN.md
 ```
-
-</details>
-
-<details>
-<summary><b>Skills de terceros incluidas</b></summary>
-
-<br>
-
-`impeccable` · `web-design-guidelines` · `emil-design-eng` · `mobile-native` · `fixing-accessibility` · `break-ui` · `vercel-react-best-practices`
-
-Copiadas sin cambios de sus autores, cada una con su licencia. Detalle en [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
 </details>
 
