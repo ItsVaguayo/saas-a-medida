@@ -1,19 +1,18 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset=".github/readme/banner-oscuro.svg">
-  <img alt="saas-a-medida: un SaaS a medida para tu cliente, del primer cuestionario a producción" src=".github/readme/banner-claro.svg" width="100%">
-</picture>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:2563eb,55:7c3aed,100:d97757&text=saas-a-medida&fontColor=ffffff&fontSize=66&fontAlignY=36&desc=Plugin%20de%20Claude%20Code%20para%20hacer%20software%20a%20medida&descAlignY=57&descSize=19&animation=fadeIn" alt="saas-a-medida, plugin de Claude Code para hacer software a medida" width="100%">
+
+<a href="#así-se-trabaja"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=26&duration=2600&pause=1100&color=7C3AED&center=true&vCenter=true&width=760&height=48&lines=Del+cuestionario+del+cliente+a+producci%C3%B3n;Un+alcance+en+PDF+que+el+cliente+entiende;Un+PR+por+m%C3%B3dulo%2C+revisado+antes+de+entrar;72+piezas+de+interfaz+listas+para+copiar;T%C3%BA+decides.+Claude+prepara+y+pregunta" alt="Del cuestionario del cliente a producción"></a>
 
 <br>
-<br>
 
-[![Versión](https://img.shields.io/badge/versión-1.3.0-2563eb?style=flat-square)](.claude-plugin/plugin.json)
-[![Claude Code](https://img.shields.io/badge/Claude_Code-plugin-d97757?style=flat-square)](https://docs.claude.com/en/docs/claude-code)
-[![Licencia](https://img.shields.io/badge/licencia-CC_BY--NC_4.0-555?style=flat-square)](LICENSE)
-[![Idioma](https://img.shields.io/badge/idioma-español-555?style=flat-square)](#)
+[![Versión](https://img.shields.io/badge/versión-1.3.0-2563eb?style=for-the-badge)](.claude-plugin/plugin.json)
+[![Claude Code](https://img.shields.io/badge/Claude_Code-plugin-d97757?style=for-the-badge&logo=claude&logoColor=white)](https://docs.claude.com/en/docs/claude-code)
+[![Licencia](https://img.shields.io/badge/licencia-CC_BY--NC_4.0-7c3aed?style=for-the-badge&logo=creativecommons&logoColor=white)](LICENSE)
+[![Estrellas](https://img.shields.io/github/stars/ItsVaguayo/saas-a-medida?style=for-the-badge&logo=github&color=0b1220)](https://github.com/ItsVaguayo/saas-a-medida/stargazers)
+[![Último cambio](https://img.shields.io/github/last-commit/ItsVaguayo/saas-a-medida?style=for-the-badge&label=último%20cambio&color=059669)](https://github.com/ItsVaguayo/saas-a-medida/commits/main)
 
-[Instalación](#instalación) · [Así se trabaja](#así-se-trabaja) · [Las fases](#las-fases) · [Lo que recibe el cliente](#lo-que-recibe-el-cliente) · [El kit](#el-kit-de-interfaz) · [En equipo](#en-equipo)
+**[Instalación](#-instalación)** &nbsp;·&nbsp; **[Así se trabaja](#-así-se-trabaja)** &nbsp;·&nbsp; **[Las fases](#-las-fases)** &nbsp;·&nbsp; **[El cliente](#-lo-que-recibe-el-cliente)** &nbsp;·&nbsp; **[El kit](#-el-kit-de-interfaz)** &nbsp;·&nbsp; **[En equipo](#-en-equipo)**
 
 </div>
 
@@ -23,16 +22,40 @@ Claude Code escribe código muy rápido. Lo que no trae de serie es el oficio de
 
 Este plugin le enseña ese oficio. Son once fases, y en cada una Claude sabe qué tiene que salir, cuándo se da por cerrada y qué te tiene que preguntar antes de seguir.
 
-| Donde se tuerce un proyecto | Lo que hace el plugin |
-|---|---|
-| El alcance se queda en el aire | Un documento de alcance en PDF que el cliente lee en cinco minutos: qué entra, qué no y qué necesitamos de él |
-| El cliente contesta tarde y a medias | Un panel con cada duda explicada fácil y sus opciones, donde responde en la propia tarjeta |
-| Dos personas tocan lo mismo | Reparto por módulos enteros, un fichero de avance por módulo y aviso de los PR que esperan revisión |
-| Nadie sabe cuánto falta | El avance sale de puntos comprobables, y de ahí el porcentaje que ve el cliente |
-| Cada pantalla se inventa desde cero | 72 piezas de interfaz ya probadas, y la norma de mirar productos reales antes de diseñar |
-| La demo se cuela en producción | Lista de salida con seguridad, textos legales y un despliegue que vuelve atrás solo si falla |
+<table>
+<tr>
+<td width="33%" valign="top">
+<h3>📄 Alcance cerrado</h3>
+Un PDF que el cliente lee en cinco minutos: qué entra, qué no y qué necesitamos de él.
+</td>
+<td width="33%" valign="top">
+<h3>💬 Dudas con respuesta</h3>
+Un panel con cada pregunta explicada fácil, donde el cliente contesta en la propia tarjeta.
+</td>
+<td width="33%" valign="top">
+<h3>📊 Avance real</h3>
+Sale de puntos comprobables, y de ahí el porcentaje que ve el cliente.
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<h3>👥 Equipo sin choques</h3>
+Reparto por módulos enteros y aviso de los PR que esperan revisión.
+</td>
+<td width="33%" valign="top">
+<h3>🧩 72 piezas de interfaz</h3>
+Probadas, en claro y oscuro, que se copian al proyecto.
+</td>
+<td width="33%" valign="top">
+<h3>🚀 Salida segura</h3>
+Seguridad, textos legales y un despliegue que vuelve atrás solo si falla.
+</td>
+</tr>
+</table>
 
-## Instalación
+<img src=".github/readme/linea.svg" width="100%" alt="">
+
+## ⚡ Instalación
 
 ```bash
 claude plugin marketplace add ItsVaguayo/saas-a-medida
@@ -42,7 +65,8 @@ claude plugin marketplace add ItsVaguayo/saas-a-medida
 claude plugin install saas-a-medida@saas-a-medida
 ```
 
-Con él se instalan solos `feature-dev`, `frontend-design`, `pr-review-toolkit` y `claude-security`, del marketplace oficial de Anthropic. Al activarlo te pide el nombre y la web que saldrán en los PDF para clientes; puedes dejarlos vacíos.
+> [!NOTE]
+> Con él se instalan solos `feature-dev`, `frontend-design`, `pr-review-toolkit` y `claude-security`, del marketplace oficial de Anthropic. Al activarlo te pide el nombre y la web que saldrán en los PDF para clientes; puedes dejarlos vacíos.
 
 <details>
 <summary><b>Solo en un proyecto, actualizar y compañeros</b></summary>
@@ -56,7 +80,7 @@ Con él se instalan solos `feature-dev`, `frontend-design`, `pr-review-toolkit` 
 
 </details>
 
-## Así se trabaja
+## 💬 Así se trabaja
 
 Abres Claude Code en la carpeta del proyecto, o en una vacía, y hablas normal. La skill se carga sola.
 
@@ -73,16 +97,20 @@ Cuando hay algo que decidir, no lo esconde en un párrafo ni decide por ti. Te l
   <img alt="Claude pregunta con un menú cómo poner en el documento de alcance una integración que aún no se ha podido probar" src=".github/readme/sesion-claro.svg" width="100%">
 </picture>
 
-En un proyecto ya empezado, mira sus ficheros y su historial, te dice en qué fase está y sigue desde ahí. Y nada sale hacia el cliente sin pasar por ti: Claude lo prepara y tú lo envías.
+> [!IMPORTANT]
+> Nada sale hacia el cliente sin pasar por ti. Claude prepara el documento, el mensaje o la demo, y tú lo revisas y lo envías.
 
-## Las fases
+En un proyecto ya empezado, mira sus ficheros y su historial, te dice en qué fase está y sigue desde ahí.
+
+## 🧭 Las fases
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset=".github/readme/fases-oscuro.svg">
   <img alt="Las once fases en cuatro bloques: arranque (equipo, información, maqueta), acuerdo (alcance, plan, mockups), construcción (plan técnico, módulos) y entrega (demo, producción, soporte)" src=".github/readme/fases-claro.svg" width="100%">
 </picture>
 
-Puede haber varias abiertas a la vez: se puede estar desarrollando con dudas del cliente todavía pendientes.
+> [!TIP]
+> Puede haber varias abiertas a la vez. Se puede estar desarrollando con dudas del cliente todavía pendientes: lo que espera respuesta se marca y el resto sigue.
 
 <details>
 <summary><b>Qué sale de cada fase y cuándo se cierra</b></summary>
@@ -91,23 +119,25 @@ Puede haber varias abiertas a la vez: se puede estar desarrollando con dudas del
 
 | | Fase | Qué sale | Se cierra cuando |
 |:-:|---|---|---|
-| **0** | Equipo y proyecto | Ficha, `CLAUDE.md`, `docs/`, CI y ramas protegidas | confirmas equipo y carpetas |
-| **1** | Información del cliente | Lo que contó, y sus dudas en un panel | lo que decide el alcance tiene respuesta |
-| **2** | Maqueta base | Demo de partida o referencia, stack decidido | confirmas la base |
-| **3** | Documento de alcance | PDF para el cliente | lo revisas y lo envías tú |
-| **4** | Plan de la plataforma | Pantallas, roles y recorridos | lo apruebas |
-| **5** | Mockups y estilo | Dos o tres direcciones, la elegida en variables | eliges una |
-| **6** | Plan técnico | Especificación, reparto, ramas, avance por módulo | lo das por bueno |
-| **7** | Desarrollo | Un PR por módulo, revisado y con el CI en verde | todo está en `develop` |
-| **8** | Demo al cliente | Guion, datos de demo, correcciones | el cliente da su conformidad por escrito |
-| **9** | Producción | Despliegue seguro, legal y copias que salen del servidor | se ha probado una restauración |
-| **10** | Soporte | Registro de cambios e incidencias | no se cierra |
+| 🔵 **0** | Equipo y proyecto | Ficha, `CLAUDE.md`, `docs/`, CI y ramas protegidas | confirmas equipo y carpetas |
+| 🔵 **1** | Información del cliente | Lo que contó, y sus dudas en un panel | lo que decide el alcance tiene respuesta |
+| 🔵 **2** | Maqueta base | Demo de partida o referencia, stack decidido | confirmas la base |
+| 🟣 **3** | Documento de alcance | PDF para el cliente | lo revisas y lo envías tú |
+| 🟣 **4** | Plan de la plataforma | Pantallas, roles y recorridos | lo apruebas |
+| 🟣 **5** | Mockups y estilo | Dos o tres direcciones, la elegida en variables | eliges una |
+| 🟠 **6** | Plan técnico | Especificación, reparto, ramas, avance por módulo | lo das por bueno |
+| 🟠 **7** | Desarrollo | Un PR por módulo, revisado y con el CI en verde | todo está en `develop` |
+| 🟢 **8** | Demo al cliente | Guion, datos de demo, correcciones | el cliente da su conformidad por escrito |
+| 🟢 **9** | Producción | Despliegue seguro, legal y copias que salen del servidor | se ha probado una restauración |
+| 🟢 **10** | Soporte | Registro de cambios e incidencias | no se cierra |
 
 Al cerrar el proyecto se apuntan las lecciones, para que la skill llegue mejor al siguiente.
 
 </details>
 
-## Lo que recibe el cliente
+<img src=".github/readme/linea.svg" width="100%" alt="">
+
+## 📄 Lo que recibe el cliente
 
 ### Un documento de alcance que se entiende
 
@@ -146,9 +176,13 @@ Cada módulo tiene sus puntos sacados de la especificación: hecho, a medias, fa
   - Envío por correo
 ```
 
-Un commit con `#facturas` en el mensaje aparece solo en su módulo.
+Un commit con <kbd>#facturas</kbd> en el mensaje aparece solo en su módulo.
 
-## El kit de interfaz
+<img src=".github/readme/linea.svg" width="100%" alt="">
+
+## 🧩 El kit de interfaz
+
+<img src="https://skillicons.dev/icons?i=react,vite,css,js,vitest&theme=light" alt="React, Vite, CSS, JavaScript y Vitest" height="44">
 
 41 módulos en React y CSS plano, con catálogo y pruebas, y otros 31 componentes complementarios. Se copian al proyecto y toman el tema de sus variables: cambias el color, el radio o la densidad y cambia todo. Vienen en claro y en oscuro.
 
@@ -190,7 +224,8 @@ Un commit con `#facturas` en el mensaje aparece solo en su módulo.
 </tr>
 </table>
 
-Cada demo del catálogo lleva datos difíciles a propósito: un nombre larguísimo, un importe de siete cifras, una fila sin correo. Si la pieza aguanta eso, aguanta al cliente.
+> [!TIP]
+> Cada demo del catálogo lleva datos difíciles a propósito: un nombre larguísimo, un importe de siete cifras, una fila sin correo. Si la pieza aguanta eso, aguanta al cliente.
 
 <details>
 <summary><b>Los 41 módulos del kit</b></summary>
@@ -212,28 +247,33 @@ npm install && npm run dev
 
 </details>
 
-## En equipo
+## 👥 En equipo
 
 Sirve igual para una persona sola. Con dos o más, añade esto:
 
 | | |
 |---|---|
-| **Reparto por módulos enteros** | Contrato, back, pantalla y tests en manos de una persona. Nadie espera a nadie. |
-| **Aviso de PR** | Al abrir Claude y cada 15 minutos: qué PR esperan tu revisión, también los que ya revisaste y han cambiado, y cuáles tuyos tienen cambios pedidos. |
-| **Revisión en dos niveles** | En cada PR, código, simplificación, datos extremos y seguridad si toca. Antes de la demo, una pasada entera de diseño, móvil y accesibilidad. |
-| **CI y ramas protegidas** | Plantilla de GitHub Actions y cuatro niveles de protección para `develop` y `main`, que eliges al empezar. |
-| **Guías para cualquier IA** | Cómo se construye y se comprueba cada módulo, para que otro modelo u otro agente llegue al mismo resultado. |
-| **Quien no lleva al cliente no decide alcance** | Si te habla otra persona del equipo, Claude apunta la duda para quien lleva el contacto y sigue con lo demás. |
+| 🧱 **Reparto por módulos enteros** | Contrato, back, pantalla y tests en manos de una persona. Nadie espera a nadie. |
+| 🔔 **Aviso de PR** | Al abrir Claude y cada 15 minutos: qué PR esperan tu revisión, también los que ya revisaste y han cambiado, y cuáles tuyos tienen cambios pedidos. |
+| 🔍 **Revisión en dos niveles** | En cada PR, código, simplificación, datos extremos y seguridad si toca. Antes de la demo, una pasada entera de diseño, móvil y accesibilidad. |
+| 🛡️ **CI y ramas protegidas** | Plantilla de GitHub Actions y cuatro niveles de protección para `develop` y `main`, que eliges al empezar. |
+| 🤖 **Guías para cualquier IA** | Cómo se construye y se comprueba cada módulo, para que otro modelo u otro agente llegue al mismo resultado. |
+| 🙋 **Quien no lleva al cliente no decide alcance** | Si te habla otra persona del equipo, Claude apunta la duda para quien lleva el contacto y sigue con lo demás. |
 
-## Hasta producción
+## 🚀 Hasta producción
 
-- **Textos sin tono de IA.** Lo que explica cosas en una demo va en un bloque marcado, y un comprobador impide que llegue a producción.
-- **Ningún dato real del cliente** en la semilla, en los tests ni en el repo, aunque nos pase el Excel.
-- **Migración de datos como un módulo más**, con ensayo antes del día bueno.
-- **Lista de salida** con seguridad y textos legales para España y la UE.
-- **Despliegue con red:** copia previa, comprobación de salud, vuelta atrás automática y copia nocturna fuera del servidor.
+- [x] **Textos sin tono de IA.** Lo que explica cosas en una demo va en un bloque marcado, y un comprobador impide que llegue a producción.
+- [x] **Ningún dato real del cliente** en la semilla, en los tests ni en el repo, aunque nos pase el Excel.
+- [x] **Migración de datos como un módulo más**, con ensayo antes del día bueno.
+- [x] **Lista de salida** con seguridad y textos legales para España y la UE.
+- [x] **Despliegue con red:** copia previa, comprobación de salud, vuelta atrás automática y copia nocturna fuera del servidor.
 
-## Requisitos
+> [!WARNING]
+> Claude pregunta antes de construir cualquier cosa que cambie permisos o envíe datos a terceros: familias, clientes finales u otras empresas.
+
+## 🧰 Requisitos
+
+<img src="https://skillicons.dev/icons?i=github,py,bash,nodejs&theme=light" alt="GitHub, Python, Bash y Node.js" height="40">
 
 | Herramienta | Para qué |
 |---|---|
@@ -275,10 +315,16 @@ Copiadas sin cambios de sus autores, cada una con su licencia. Detalle en [THIRD
 
 </details>
 
-## Licencia
+## 📜 Licencia
 
 © 2026 [ItsVaguayo](https://github.com/ItsVaguayo) · [Creative Commons Atribución-NoComercial 4.0](LICENSE)
 
 Puedes usarlo, cambiarlo y compartirlo citando a ItsVaguayo como autor, con un enlace a este repositorio y diciendo si lo has modificado. Venderlo o usarlo principalmente para sacar dinero, no. Para eso, escríbeme.
 
 Las skills de terceros incluidas mantienen su propia licencia: [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:2563eb,55:7c3aed,100:d97757&section=footer" alt="" width="100%">
+
+</div>
