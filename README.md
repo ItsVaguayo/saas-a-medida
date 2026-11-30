@@ -101,29 +101,27 @@ Puede haber varias abiertas a la vez. Al cerrar el proyecto se apuntan las lecci
 
 Lo que ve el cliente sale con el mismo cuidado que el código. Nada se le envía sin que lo revises.
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**Documento de alcance en PDF**
+### Documento de alcance en PDF
 
 Qué entra, qué se conecta con sus sistemas, qué queda fuera y qué necesitamos de él. Con tu nombre y tu color.
 
-</td>
+<img src=".github/readme/alcance.png" alt="Las tres páginas del documento de alcance de ejemplo">
+
+<table>
+<tr>
+<td width="50%"><img src=".github/readme/dudas.png" alt="Panel de dudas con dos preguntas abiertas para el cliente"></td>
 <td width="50%" valign="top">
 
 **Panel de dudas**
 
-Cada pregunta explicada fácil, con el porqué y las opciones. Las respuestas se guardan en la propia tarjeta y el equipo tiene su pestaña técnica aparte.
+Cada pregunta explicada fácil, con el porqué y las opciones que vemos. El cliente responde en la propia tarjeta, y lo que bloquea un módulo se marca.
+
+El equipo tiene una pestaña técnica aparte que el cliente no ve.
 
 </td>
 </tr>
 <tr>
-<td colspan="2"><img src=".github/readme/alcance.png" alt="Las tres páginas del documento de alcance de ejemplo"></td>
-</tr>
-<tr>
-<td width="50%"><img src=".github/readme/dudas.png" alt="Panel de dudas con dos preguntas abiertas para el cliente"></td>
-<td width="50%" valign="top">
+<td colspan="2">
 
 **Avance en el OS de Custom Soft Lab**
 
